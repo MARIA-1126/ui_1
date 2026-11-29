@@ -22,4 +22,4 @@ A Flutter UI project built using Dart and Flutter.
 
 ## App Preview
 
-![Fitness Checker Home](screenshots/fitness_home.png)
+![Fitness Checker Home](Screenshots/Fitness checker ui.png)
